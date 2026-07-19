@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Workshop — Ashton &amp; Austin</title>
+<meta name="description" content="A build log of tools, games, and music by Ashton and Austin.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid-backdrop" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <span class="mark">⌖ WORKSHOP</span>
+    <nav class="nav">
+      <a href="#tools">Tools</a>
+      <a href="#games">Games</a>
+      <a href="#music">Music</a>
+      <a href="#about">Builders</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <p class="eyebrow">EST. 2026 — BUILD LOG NO. 001</p>
+    <h1>ASHTON &amp; AUSTIN<span class="dot">.</span><br>THE WORKSHOP</h1>
+    <p class="hero-sub">Two builders, one repo. Tools we made, games we broke, music we recorded. Everything below is real, shipped, and still getting better.</p>
+    <div class="hero-stats">
+      <div><span class="num" id="stat-tools">0</span><span class="label">Tools</span></div>
+      <div><span class="num" id="stat-games">0</span><span class="label">Games</span></div>
+      <div><span class="num" id="stat-music">0</span><span class="label">Tracks</span></div>
+    </div>
+  </section>
+
+  <section id="tools" class="bench">
+    <div class="wrap">
+      <h2><span class="tag">01</span> Tools</h2>
+      <p class="section-sub">Little utilities we built to solve our own problems.</p>
+      <div class="card-grid" id="tools-grid"></div>
+    </div>
+  </section>
+
+  <section id="games" class="bench alt">
+    <div class="wrap">
+      <h2><span class="tag">02</span> Games</h2>
+      <p class="section-sub">Things you can play. Some finished, some still in the workshop.</p>
+      <div class="card-grid" id="games-grid"></div>
+    </div>
+  </section>
+
+  <section id="music" class="bench">
+    <div class="wrap">
+      <h2><span class="tag">03</span> Music</h2>
+      <p class="section-sub">Tracks, loops, and experiments.</p>
+      <div class="card-grid" id="music-grid"></div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap about-inner">
+      <div class="about-card">
+        <h3>Ashton</h3>
+        <p class="role">Builder</p>
+        <p class="bio">Add a line here about what Ashton's into — favorite tools, current project, whatever's true right now.</p>
+      </div>
+      <div class="about-card">
+        <h3>Austin</h3>
+        <p class="role">Builder</p>
+        <p class="bio">Add a line here about what Austin's into — favorite tools, current project, whatever's true right now.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Built by Ashton &amp; Austin. Open source, open workshop.</p>
+    <p class="footer-note">Edit <code>projects.js</code> to add new builds — no rebuild needed.</p>
+  </div>
+</footer>
+
+<script src="projects.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
